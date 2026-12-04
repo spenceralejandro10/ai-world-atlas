@@ -1,17 +1,41 @@
 {
-  "generatedAt": "2026-12-03T12:37:23.104Z",
+  "generatedAt": "2026-12-04T19:03:40.333Z",
   "items": [
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus - TechCrunch",
-      "summary": "OpenAI rolls out Dots agent to ChatGPT Plus &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-02",
-      "company": "OpenAI",
-      "related": "OpenAI",
+      "title": "Anthropic to launch applied frontier AI lab in India in early 2027 - Reuters",
+      "summary": "Anthropic to launch applied frontier AI lab in India in early 2027 &nbsp;&nbsp; Reuters",
+      "date": "2026-12-03",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "TechCrunch",
+      "category": "IA",
+      "source": "Reuters",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVl5cXF4cVl6RVVrM29aQ09mQW1FRjloaVNPcC1JOWFDZ0RVb3RpOFVoSTNnd1pKc0dCN1JiMmpPX1RTWWZsMkNPUTM0LURPQndFN3NhOWlMdlk4dU03QzFBaVBZcWFQaTZ2a3U3QTcwU3VxcndERWhFY3FaZndOUy01XzU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c?oc=5"
+    },
+    {
+      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters",
+      "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount &nbsp;&nbsp; Reuters",
+      "date": "2026-12-03",
+      "company": "DeepSeek",
+      "related": "DeepSeek",
+      "region": "China / Asia",
+      "category": "Modelos fundacionales",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5"
+    },
+    {
+      "title": "Mistral unveils new AI model for car crash simulation - Reuters",
+      "summary": "Mistral unveils new AI model for car crash simulation &nbsp;&nbsp; Reuters",
+      "date": "2026-12-03",
+      "company": "Mistral",
+      "related": "Mistral",
+      "region": "Europa",
+      "category": "Modelos fundacionales",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5"
     },
     {
       "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find - TechCrunch",
@@ -38,16 +62,16 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
     },
     {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future. - TechCrunch",
-      "summary": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future. &nbsp;&nbsp; TechCrunch",
-      "date": "2026-11-30",
-      "company": "OpenAI",
-      "related": "OpenAI",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time - TechCrunch",
+      "summary": "AWS is making Anthropic Claude available on-premises for the first time &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-02",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
+      "category": "IA",
       "source": "TechCrunch",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnhkSmhwVXVXc3N6SVM2ay0yY21oTmp6VDJyU0FRd0RMMVljbGtPUExYUXVxUFowNERNZkJvYVBYcXlmU0dKMjNaUU5UYzZxTEhhQTMwQ3liSVhUUEpmWDhHSkJOeklVa0h6Z2QxWDN5NU9JSVNGQmxrcWhpemtOdk1jQmZOQjlKSGU4bUFGMjZ3TXdBaGpLZjlhOU1QWkNyemtwZGJDQ2RLRUs3Tl9sekxaTmg1QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5"
     },
     {
       "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters",
@@ -74,18 +98,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjlyZjltNFNDN3lDTzV5ZUFCd1hGaFoybGhOdnNyRVNqcDlOaTRDWmtlT25IMC1DVWRaU01VbUphaExXN2VEbzh3TEpiRERQenZUUDdoSmRGYW1ucTRRRWZ5b3F4OWVDbk5OZ1Z1bVBaRl9sR1pJRm4zcm1Iam9oZ2Y5TDdSTzA3ZTdmMElLQUFSYXZhV3Baa2JNX0hrYmZVVjBfNEctcVNjcXVQS2gwQjJhSWI5QlZIQUNLS3ZQdTE3dw?oc=5"
     },
     {
-      "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption - Reuters",
-      "summary": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption &nbsp;&nbsp; Reuters",
-      "date": "2026-12-01",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5"
-    },
-    {
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details - TechCrunch",
       "summary": "OpenAI echoes Anthropic’s call to pace AI, minus the details &nbsp;&nbsp; TechCrunch",
       "date": "2026-11-30",
@@ -96,18 +108,6 @@
       "source": "TechCrunch",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWpGTnpHYzJCZFZWZDFmazNuNldyRURGeHRTTS05eEFTbVpQOUY4VVVHNTRPbGJTMlpNdkZCUDZkNGNFRWs2dnhjcWZYQjdNemtzRXRKRl9JV2VMazZCLWduQVpiWFdHMVFEZkJqMGpKNC1kV1gySU42MFMyZWszdnFzZnN5VDdGd1RfV1BrV3hXRHRyYVZWUQ?oc=5"
-    },
-    {
-      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself - Reuters",
-      "summary": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself &nbsp;&nbsp; Reuters",
-      "date": "2026-11-30",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5"
     },
     {
       "title": "Microsoft unveils AI models for coding, cybersecurity as it takes on Anthropic, OpenAI - Reuters",
