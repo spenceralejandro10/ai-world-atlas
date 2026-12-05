@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-04T19:03:40.333Z",
+  "generatedAt": "2026-12-05T18:46:52.175Z",
   "items": [
-    {
-      "title": "Anthropic to launch applied frontier AI lab in India in early 2027 - Reuters",
-      "summary": "Anthropic to launch applied frontier AI lab in India in early 2027 &nbsp;&nbsp; Reuters",
-      "date": "2026-12-03",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c?oc=5"
-    },
     {
       "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters",
       "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount &nbsp;&nbsp; Reuters",
@@ -62,16 +50,16 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time - TechCrunch",
-      "summary": "AWS is making Anthropic Claude available on-premises for the first time &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-02",
-      "company": "Anthropic",
-      "related": "Anthropic",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption - The Verge",
+      "summary": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption &nbsp;&nbsp; The Verge",
+      "date": "2026-12-03",
+      "company": "OpenAI",
+      "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "IA",
-      "source": "TechCrunch",
+      "source": "The Verge",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzRrc0pISTZyMm5NZVRPbmxPZnRkQk81NVNWcExtakdVazV4Y01qMERqZGtZQU51eElYNzJULXVNUms3RXEzb0pFcFcwSWtpMUpZUHBpQTMybWd0dzUwRHFfZVd4OGR3aDVJSmV4UVF1MGU0TU5CR3J0bzNocU1MTUhNMGg4YmVVU3NHYVJWWU0tOVVEOTlIRU9tR2ltWjdFdnc0aWx4Nko1WTR1cktfVjJTenk?oc=5"
     },
     {
       "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters",
@@ -98,16 +86,16 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjlyZjltNFNDN3lDTzV5ZUFCd1hGaFoybGhOdnNyRVNqcDlOaTRDWmtlT25IMC1DVWRaU01VbUphaExXN2VEbzh3TEpiRERQenZUUDdoSmRGYW1ucTRRRWZ5b3F4OWVDbk5OZ1Z1bVBaRl9sR1pJRm4zcm1Iam9oZ2Y5TDdSTzA3ZTdmMElLQUFSYXZhV3Baa2JNX0hrYmZVVjBfNEctcVNjcXVQS2gwQjJhSWI5QlZIQUNLS3ZQdTE3dw?oc=5"
     },
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details - TechCrunch",
-      "summary": "OpenAI echoes Anthropic’s call to pace AI, minus the details &nbsp;&nbsp; TechCrunch",
-      "date": "2026-11-30",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
+      "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing &nbsp;&nbsp; The Hacker News",
+      "date": "2026-12-05",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "TechCrunch",
+      "category": "Modelos fundacionales",
+      "source": "The Hacker News",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWpGTnpHYzJCZFZWZDFmazNuNldyRURGeHRTTS05eEFTbVpQOUY4VVVHNTRPbGJTMlpNdkZCUDZkNGNFRWs2dnhjcWZYQjdNemtzRXRKRl9JV2VMazZCLWduQVpiWFdHMVFEZkJqMGpKNC1kV1gySU42MFMyZWszdnFzZnN5VDdGd1RfV1BrV3hXRHRyYVZWUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5"
     },
     {
       "title": "Microsoft unveils AI models for coding, cybersecurity as it takes on Anthropic, OpenAI - Reuters",
@@ -120,6 +108,18 @@
       "source": "Reuters",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ05INXRWaGd0ZFhsSkZWMjBZeFNJYU1JOEhkRG9PT1V5SUl6YTNNMzFWblJXZVdjVHJzZW5raFlUbzlHMTNHemFUVWZab28xS0M3RzkyN2c2Ukl6VUR4SUF6RFRpVjRieGRFUWJGZUNsMzkyR1B0bnlxSFFQMHpFT2JCQ09KM0FMcUZWXzlZaEVmanRiMmtuOGxGQnNKbDZkM0hJVGpwNURRN0daX29GX2tHZ0pIU3NrRk5JbVVpZ1d1WGN0cHc?oc=5"
+    },
+    {
+      "title": "OpenAI models crack toughest UK cyberattack test in just five hours without human help - IOL",
+      "summary": "OpenAI models crack toughest UK cyberattack test in just five hours without human help &nbsp;&nbsp; IOL",
+      "date": "2026-12-05",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "IOL",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUZ0SHBFLWNCVGlvRWNmR21DU1ZxMWFETzQ3QnlrUm4xSk5ZWDR0OGo3VkhoZ0htZTZIVkR0S054cnRJWjk4QS1IcWgwc21rMExOMzRFMWpyeDczLWNkaDBIYnhpQUh6WER4NzE5LW9UQUdKNGQ2M3NDRzh1ckVWOFZWdGN4dy1MTFU2TDZFSWFPdEJiREQ2QmN0bkM2UExNMFR1NXJDLXJUQXVvbjZQT0xBZ0duQ1hlYTBPNmNfcXZ6c1U?oc=5"
     }
   ]
 }
