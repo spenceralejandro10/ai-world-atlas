@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-06T18:43:41.201Z",
+  "generatedAt": "2026-12-07T23:49:28.908Z",
   "items": [
-    {
-      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters",
-      "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount &nbsp;&nbsp; Reuters",
-      "date": "2026-12-03",
-      "company": "DeepSeek",
-      "related": "DeepSeek",
-      "region": "China / Asia",
-      "category": "Modelos fundacionales",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5"
-    },
     {
       "title": "Mistral unveils new AI model for car crash simulation - Reuters",
       "summary": "Mistral unveils new AI model for car crash simulation &nbsp;&nbsp; Reuters",
@@ -50,6 +38,18 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
     },
     {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point” - MIT Technology Review",
+      "summary": "OpenAI’s chief scientist: “We must establish a stopping point” &nbsp;&nbsp; MIT Technology Review",
+      "date": "2026-12-07",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "MIT Technology Review",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0VNendISjljeVBBeDJrZTYtd1hkRTFDWmdNLV9sRUNuZ1ZYalFKQzJEX3dRVm4ta3o5MTR6cWd0TVgxVnB2SXhQYlZJY180R1pCLTFyR3hYZVJZaGdZUUlkWmZNVVJDeWtxT0YwczZvUWphVHpzV2R4T2VsSXN0WHA2VWpIWnNBbGJPVFVDODh6MnBXVUJQTmZsMlg0U2xMLWdPSzU5WFQtVlZ3NWpOQtIBtgFBVV95cUxOWDFSSk4zRlFid25JZ3BkZXlvbGdKRGtIY2FjZklETHBoMkFpWDB3UmZCVU5QLTRLMWNfSTdzZmMzUkdaX1lDTEh6Z0RSQnl3S0NmTTd3cDVoRGh6Y2RabmpCOTZUZWtaVUo0WkQtbTVldTh4RElPOTFjNjhKSW1pMElZdldiTFdHNTJEeWNjYzdRNVhDYUNMQ1FIOEJoV1RYRmV3M0dDR1EtNTVQSW5GZTl3ajAzQQ?oc=5"
+    },
+    {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ - TechCrunch",
       "summary": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ &nbsp;&nbsp; TechCrunch",
       "date": "2026-12-05",
@@ -62,64 +62,64 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW01N1BubkNRRHBqMVBmX001a0FmU1B1dFpFRVF1dHY2SHk5WkxMRjVTSkpTRDZLd1dUb2Q5WHg1cldtZk1BRHlESjdGMmxMeElmSkJIdE1mNXNvUTdHZ3R4ekJ3U0VUeFVWQWcySXhNY01CNnp6endfeWMyRVBsOTZxUWhPTUdCd3M1dGhKb0p6TnlVNUVSUk9lbllJN3g1WUMzQ0ZiMkdqTU4xNV83MHQxUlRERTBUeFZJMkl1RVk?oc=5"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B - TechCrunch",
-      "summary": "OpenAI’s annualized revenue reportedly hovers at $50B &nbsp;&nbsp; TechCrunch",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography - The Verge",
+      "summary": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography &nbsp;&nbsp; The Verge",
       "date": "2026-12-05",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "IA",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says - TechCrunch",
-      "summary": "OpenAI is restricting its independent evaluators, Apollo Research exec says &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-04",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmgtcHVvTU9NRldUemh3dGlQNmlULVgxdmp3V3kwRmhwNlhndmFXbFJ0aHREaE9XZDA0OWFuLVpnZjVZVUhCRUNGcDZNbDY5eEpwMmR1OHN4anpuVkc2REY3cUx2Vk1FMThXU1JZSXF0VHdnRnkwWDZjLWhkM1VVdHA3UXMzbTFFT0VuQ094RFNTcEdWTmRxSl94MDJrYlFJcWtqenNTYWNUUERGNkE?oc=5"
-    },
-    {
-      "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters",
-      "summary": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say &nbsp;&nbsp; Reuters",
-      "date": "2026-12-02",
-      "company": "Alibaba",
-      "related": "Alibaba",
-      "region": "China / Asia",
-      "category": "Infraestructura",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5"
-    },
-    {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped - The Verge",
-      "summary": "Anthropic seemed poised to end privacy — then its research dropped &nbsp;&nbsp; The Verge",
-      "date": "2026-12-01",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
       "source": "The Verge",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjlyZjltNFNDN3lDTzV5ZUFCd1hGaFoybGhOdnNyRVNqcDlOaTRDWmtlT25IMC1DVWRaU01VbUphaExXN2VEbzh3TEpiRERQenZUUDdoSmRGYW1ucTRRRWZ5b3F4OWVDbk5OZ1Z1bVBaRl9sR1pJRm4zcm1Iam9oZ2Y5TDdSTzA3ZTdmMElLQUFSYXZhV3Baa2JNX0hrYmZVVjBfNEctcVNjcXVQS2gwQjJhSWI5QlZIQUNLS3ZQdTE3dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWxxVFFaYTUzRUdPSDBNZUdMZzFydllia3RpVDJhUEJCbmtHV251Y1o5WF9xUGQ0al9PLTBpVEdodFJrYzgxTy1UZmNZOXFKSDBQMXhjTU53NHJsS2dWdmJBQlRjT0IyY19ETWRhMUlLNHc4OUlPRzBWR3BfZUU1UWxTWk44bGhBSExJM3Q0ZWFJeDQxMGtFMnBUUUJWUlV5d05IeWRnbTdaY2oxQlE?oc=5"
     },
     {
-      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
-      "summary": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws &nbsp;&nbsp; Fox Business",
-      "date": "2026-12-06",
+      "title": "OpenAI scientist proposes industry AI limits tied to model intelligence metric - Reuters",
+      "summary": "OpenAI scientist proposes industry AI limits tied to model intelligence metric &nbsp;&nbsp; Reuters",
+      "date": "2026-11-22",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "Modelos fundacionales",
-      "source": "Fox Business",
+      "source": "Reuters",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0ZQb0xtalJ5djRmZmkwQnhmdDBlMEtncDUtUEJsUFBtWmptbkdVQ3c5QjY2TzhKN0NFT2ZzYnZmenQxY1lrUWFFYjJsdS1KazdRUkJINEJRemQ1alh6TGtnNW1nRE92bTF3RW9FMTIyODB3UmpBaW5oSzFDWDFVT3FXdjZDVzQ0TVNVd29nQzZvY3ByWVpBLUlhRVg0bFZiRHUxVjhqclptLUMycDJlYVBsQXQ4a28tRnFnbQ?oc=5"
+    },
+    {
+      "title": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws - AI Magazine",
+      "summary": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws &nbsp;&nbsp; AI Magazine",
+      "date": "2026-12-07",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "AI Magazine",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzR6TnBfT25YM1dXRjdJTlVGdGlJYlZ5YU41eEJFVWJBTXhPVFpjYkFyQ2lFZ1lNRGJVUjJfUEZrLVdCQmJGdkRvVkVqT3l3ajA4RTM0U3I4c0pSNTl6WnpLcV9YVzUwcmc2cVRCb3FhbEFtaFBkTlpIRjRHWGV3dW5fODJkdm1abUh3YnFIaEtTNkVpSXpVeHZPdEE5NUw0Sll0Mlk0QXJBNDBBVnRuRl9XQkw?oc=5"
+    },
+    {
+      "title": "OpenAI and Anthropic bring forward post-quantum switch after their models found cryptography weaknesses - AI News",
+      "summary": "OpenAI and Anthropic bring forward post-quantum switch after their models found cryptography weaknesses &nbsp;&nbsp; AI News",
+      "date": "2026-12-07",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "AI News",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3dIMGY2Vl9yVE91SFJDYWRzRW5TZ0xjQXZ1dGVTZWhxUWtrckVzcTdvdzQxWVZvUUtvRWo4Ykc2RG4zYVBSSGFtZWJXSHhleUZWWEV0ZDAzcVNqRURTLTNndlU0TXJkVUJVRjZnUmxaWi16cHZtNGthVlMxQWYyOXVwRGNlV0lrNUlycUwzNWhNYV9zOWZ2azVXU0RWZw?oc=5"
+    },
+    {
+      "title": "Nvidia, Microsoft, OpenAI Team Up to Let AI Agents Share Data Across Platforms - BigGo Finance",
+      "summary": "Nvidia, Microsoft, OpenAI Team Up to Let AI Agents Share Data Across Platforms &nbsp;&nbsp; BigGo Finance",
+      "date": "2026-12-07",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "BigGo Finance",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BdUY2eUI0ckJ1dGVkTkItWXFxTHdMZkt1WnZNQloxbktjU0FOVThVb3JjSlF2WTFqaHFJaGw4RE1lUmpPSmo3ekNDU1VYblVQR2ZrZThwVHk4dmhXcHJIbUdISndHeHg5c2NQOFdKTXRWTEExN0E?oc=5"
     }
   ]
 }
