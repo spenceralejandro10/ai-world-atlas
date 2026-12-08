@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:49:28.908Z",
+  "generatedAt": "2026-12-08T21:56:38.767Z",
   "items": [
     {
       "title": "Mistral unveils new AI model for car crash simulation - Reuters",
@@ -38,6 +38,18 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
     },
     {
+      "title": "Anthropic CEO says US should only pause AI development if China does too - Reuters",
+      "summary": "Anthropic CEO says US should only pause AI development if China does too &nbsp;&nbsp; Reuters",
+      "date": "2026-12-07",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5"
+    },
+    {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point” - MIT Technology Review",
       "summary": "OpenAI’s chief scientist: “We must establish a stopping point” &nbsp;&nbsp; MIT Technology Review",
       "date": "2026-12-07",
@@ -48,6 +60,18 @@
       "source": "MIT Technology Review",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0VNendISjljeVBBeDJrZTYtd1hkRTFDWmdNLV9sRUNuZ1ZYalFKQzJEX3dRVm4ta3o5MTR6cWd0TVgxVnB2SXhQYlZJY180R1pCLTFyR3hYZVJZaGdZUUlkWmZNVVJDeWtxT0YwczZvUWphVHpzV2R4T2VsSXN0WHA2VWpIWnNBbGJPVFVDODh6MnBXVUJQTmZsMlg0U2xMLWdPSzU5WFQtVlZ3NWpOQtIBtgFBVV95cUxOWDFSSk4zRlFid25JZ3BkZXlvbGdKRGtIY2FjZklETHBoMkFpWDB3UmZCVU5QLTRLMWNfSTdzZmMzUkdaX1lDTEh6Z0RSQnl3S0NmTTd3cDVoRGh6Y2RabmpCOTZUZWtaVUo0WkQtbTVldTh4RElPOTFjNjhKSW1pMElZdldiTFdHNTJEeWNjYzdRNVhDYUNMQ1FIOEJoV1RYRmV3M0dDR1EtNTVQSW5GZTl3ajAzQQ?oc=5"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations - TechCrunch",
+      "summary": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-07",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHhPU19YdWlXSy1lcnozWkRvQ2V2UHVVNDJXcFg1WHJBWWltdE02WlBHemhkNzBJYy13alNIekI2eXdhM3ZpNFNpWXZrODhMNDE5V0hVcE1ybXF0b1g0MHAwOFdkbWxQbUZhaXFzWW93MHR5VDdIV1o0ZUxreFhhelFnMkxaUl9UMmhGSFFxeDNlTTBtd0xBdzRNTEdnRE5tdHNyWGVwdUdBYUpZRzBmNlZOTGVsTzFkSVNsNGN3azF0MW5OWHRFRHcwYjhUTzdJcFE0?oc=5"
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ - TechCrunch",
@@ -62,64 +86,40 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW01N1BubkNRRHBqMVBmX001a0FmU1B1dFpFRVF1dHY2SHk5WkxMRjVTSkpTRDZLd1dUb2Q5WHg1cldtZk1BRHlESjdGMmxMeElmSkJIdE1mNXNvUTdHZ3R4ekJ3U0VUeFVWQWcySXhNY01CNnp6endfeWMyRVBsOTZxUWhPTUdCd3M1dGhKb0p6TnlVNUVSUk9lbllJN3g1WUMzQ0ZiMkdqTU4xNV83MHQxUlRERTBUeFZJMkl1RVk?oc=5"
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography - The Verge",
-      "summary": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography &nbsp;&nbsp; The Verge",
-      "date": "2026-12-05",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "The Verge",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWxxVFFaYTUzRUdPSDBNZUdMZzFydllia3RpVDJhUEJCbmtHV251Y1o5WF9xUGQ0al9PLTBpVEdodFJrYzgxTy1UZmNZOXFKSDBQMXhjTU53NHJsS2dWdmJBQlRjT0IyY19ETWRhMUlLNHc4OUlPRzBWR3BfZUU1UWxTWk44bGhBSExJM3Q0ZWFJeDQxMGtFMnBUUUJWUlV5d05IeWRnbTdaY2oxQlE?oc=5"
-    },
-    {
-      "title": "OpenAI scientist proposes industry AI limits tied to model intelligence metric - Reuters",
-      "summary": "OpenAI scientist proposes industry AI limits tied to model intelligence metric &nbsp;&nbsp; Reuters",
-      "date": "2026-11-22",
-      "company": "OpenAI",
-      "related": "OpenAI",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography - CNBC",
+      "summary": "Anthropic restricts Claude AI models from being used to break cryptography &nbsp;&nbsp; CNBC",
+      "date": "2026-12-08",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
       "category": "Modelos fundacionales",
-      "source": "Reuters",
+      "source": "CNBC",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0ZQb0xtalJ5djRmZmkwQnhmdDBlMEtncDUtUEJsUFBtWmptbkdVQ3c5QjY2TzhKN0NFT2ZzYnZmenQxY1lrUWFFYjJsdS1KazdRUkJINEJRemQ1alh6TGtnNW1nRE92bTF3RW9FMTIyODB3UmpBaW5oSzFDWDFVT3FXdjZDVzQ0TVNVd29nQzZvY3ByWVpBLUlhRVg0bFZiRHUxVjhqclptLUMycDJlYVBsQXQ4a28tRnFnbQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5"
     },
     {
-      "title": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws - AI Magazine",
-      "summary": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws &nbsp;&nbsp; AI Magazine",
-      "date": "2026-12-07",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "AI Magazine",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzR6TnBfT25YM1dXRjdJTlVGdGlJYlZ5YU41eEJFVWJBTXhPVFpjYkFyQ2lFZ1lNRGJVUjJfUEZrLVdCQmJGdkRvVkVqT3l3ajA4RTM0U3I4c0pSNTl6WnpLcV9YVzUwcmc2cVRCb3FhbEFtaFBkTlpIRjRHWGV3dW5fODJkdm1abUh3YnFIaEtTNkVpSXpVeHZPdEE5NUw0Sll0Mlk0QXJBNDBBVnRuRl9XQkw?oc=5"
-    },
-    {
-      "title": "OpenAI and Anthropic bring forward post-quantum switch after their models found cryptography weaknesses - AI News",
-      "summary": "OpenAI and Anthropic bring forward post-quantum switch after their models found cryptography weaknesses &nbsp;&nbsp; AI News",
-      "date": "2026-12-07",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "AI News",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3dIMGY2Vl9yVE91SFJDYWRzRW5TZ0xjQXZ1dGVTZWhxUWtrckVzcTdvdzQxWVZvUUtvRWo4Ykc2RG4zYVBSSGFtZWJXSHhleUZWWEV0ZDAzcVNqRURTLTNndlU0TXJkVUJVRjZnUmxaWi16cHZtNGthVlMxQWYyOXVwRGNlV0lrNUlycUwzNWhNYV9zOWZ2azVXU0RWZw?oc=5"
-    },
-    {
-      "title": "Nvidia, Microsoft, OpenAI Team Up to Let AI Agents Share Data Across Platforms - BigGo Finance",
-      "summary": "Nvidia, Microsoft, OpenAI Team Up to Let AI Agents Share Data Across Platforms &nbsp;&nbsp; BigGo Finance",
-      "date": "2026-12-07",
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
+      "summary": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue &nbsp;&nbsp; The New York Times",
+      "date": "2026-12-08",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "Programación y agentes",
-      "source": "BigGo Finance",
+      "source": "The New York Times",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BdUY2eUI0ckJ1dGVkTkItWXFxTHdMZkt1WnZNQloxbktjU0FOVThVb3JjSlF2WTFqaHFJaGw4RE1lUmpPSmo3ekNDU1VYblVQR2ZrZThwVHk4dmhXcHJIbUdISndHeHg5c2NQOFdKTXRWTEExN0E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5"
+    },
+    {
+      "title": "Anthropic Restricts Cryptanalysis Research Across Advanced Claude AI Models - Security Today",
+      "summary": "Anthropic Restricts Cryptanalysis Research Across Advanced Claude AI Models &nbsp;&nbsp; Security Today",
+      "date": "2026-12-08",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "Security Today",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVB2dGRrZ25LeE9iQ1JlbG16ZUFYM3VTN0pHclRJNWJtcDBuXzZxakJLV1MwWkJlVXhXaTRVWFpkdVJ1VU9tZUNfNW1VUUhsUXVCQzJCZzBNekxXUnlOR295ZU9sVXJBYnJwMURPdHFTUHQ3YjhPNnI4eFhDMGNCd2tLendPZnRWRGRzLUlRdllZanluLUtRV2N6c1NpLUNmLXA3T20tU1ZQTlZabG5XbVlqaDFSdXVDcGozMk9hYVIwdDVl?oc=5"
     }
   ]
 }
