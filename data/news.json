@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:54:31.993Z",
+  "generatedAt": "2026-12-11T03:27:56.895Z",
   "items": [
     {
       "title": "Mistral unveils new AI model for car crash simulation - Reuters",
@@ -14,6 +14,18 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5"
     },
     {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find - TechCrunch",
+      "summary": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-01",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5"
+    },
+    {
       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier - TechCrunch",
       "summary": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier &nbsp;&nbsp; TechCrunch",
       "date": "2026-11-30",
@@ -24,6 +36,30 @@
       "source": "TechCrunch",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
+    },
+    {
+      "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain' - Reuters",
+      "summary": "Anthropic says catastrophic risk from automated AI research now 'uncertain' &nbsp;&nbsp; Reuters",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5"
+    },
+    {
+      "title": "Anthropic to stop users from developing new or improved code-breaking methods - Reuters",
+      "summary": "Anthropic to stop users from developing new or improved code-breaking methods &nbsp;&nbsp; Reuters",
+      "date": "2026-12-09",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5"
     },
     {
       "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption - TechCrunch",
@@ -50,16 +86,28 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTJxbFFGVFpjaWw3VGVoZllucnI1UXZFUzFEMW9RMHV2SmFFTXBsSnh5dGVfanVyTTdJLXZ6M0UtXzR5SU5nOE9fQWxwS25LaFJfdXRiVTQ0cEpLUVlpTXg2aHowamNnT0U3bkc2VTQyN3cyWEFQWDVIczVac0FqX1dfaV8wOE11V3RhdnFCU3dDb24xVmVSb2c0WktXeUk0bjBTOXYyWFdrRVdjRUE?oc=5"
     },
     {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point” - MIT Technology Review",
-      "summary": "OpenAI’s chief scientist: “We must establish a stopping point” &nbsp;&nbsp; MIT Technology Review",
-      "date": "2026-12-07",
-      "company": "OpenAI",
-      "related": "OpenAI",
+      "title": "Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain - Unite.AI",
+      "summary": "Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain &nbsp;&nbsp; Unite.AI",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "MIT Technology Review",
+      "category": "Modelos fundacionales",
+      "source": "Unite.AI",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0VNendISjljeVBBeDJrZTYtd1hkRTFDWmdNLV9sRUNuZ1ZYalFKQzJEX3dRVm4ta3o5MTR6cWd0TVgxVnB2SXhQYlZJY180R1pCLTFyR3hYZVJZaGdZUUlkWmZNVVJDeWtxT0YwczZvUWphVHpzV2R4T2VsSXN0WHA2VWpIWnNBbGJPVFVDODh6MnBXVUJQTmZsMlg0U2xMLWdPSzU5WFQtVlZ3NWpOQtIBtgFBVV95cUxOWDFSSk4zRlFid25JZ3BkZXlvbGdKRGtIY2FjZklETHBoMkFpWDB3UmZCVU5QLTRLMWNfSTdzZmMzUkdaX1lDTEh6Z0RSQnl3S0NmTTd3cDVoRGh6Y2RabmpCOTZUZWtaVUo0WkQtbTVldTh4RElPOTFjNjhKSW1pMElZdldiTFdHNTJEeWNjYzdRNVhDYUNMQ1FIOEJoV1RYRmV3M0dDR1EtNTVQSW5GZTl3ajAzQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0VLX3lEWWhFZ25LeS1uS1VOcFpTSWt4UDdIY0pDbzUzdGVGWVk1SVZXX1p6MHlkZVBHWExtWVAtYXBWbEVDSXVQUEw2dGk1QktmQmZLVnhRamVFNHZxRnBiS0NsdnQ0UEZVeXFjUFM3RWpvcjVuTGRRZnNkdk5EeGxUemF4LVc2a3JaN1lJWkFsaGc?oc=5"
+    },
+    {
+      "title": "Anthropic rolls out AI agent Claude Duet in 150 nations, including S. Korea - Yonhap News Agency",
+      "summary": "Anthropic rolls out AI agent Claude Duet in 150 nations, including S. Korea &nbsp;&nbsp; Yonhap News Agency",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Yonhap News Agency",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIdDhLdXZwVmdVRzdhQ3ZqTTNlb3lCQWpEY2FOZEJUMXV0VU05REZwNV9hR25fTjdWdzM5YjRlOXp5R3NBRnNXdXVOLV9GdklwRlVPdWIwTFE4Zw?oc=5"
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ - TechCrunch",
@@ -72,54 +120,6 @@
       "source": "TechCrunch",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW01N1BubkNRRHBqMVBmX001a0FmU1B1dFpFRVF1dHY2SHk5WkxMRjVTSkpTRDZLd1dUb2Q5WHg1cldtZk1BRHlESjdGMmxMeElmSkJIdE1mNXNvUTdHZ3R4ekJ3U0VUeFVWQWcySXhNY01CNnp6endfeWMyRVBsOTZxUWhPTUdCd3M1dGhKb0p6TnlVNUVSUk9lbllJN3g1WUMzQ0ZiMkdqTU4xNV83MHQxUlRERTBUeFZJMkl1RVk?oc=5"
-    },
-    {
-      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find - The Record from Recorded Future News",
-      "summary": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find &nbsp;&nbsp; The Record from Recorded Future News",
-      "date": "2026-12-09",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "The Record from Recorded Future News",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMEZrYWUxSXlPRTN6VDFyTkhGTmUtZGxIUklYTUlCVFFMYVBacmFKSnRQUGxKU3oycEZJMVdlTnA5cVdrN3FhSlNiMmZicWFvOElwb2tnNVRjSWlkcTZzQg?oc=5"
-    },
-    {
-      "title": "Chinese AI Model Matches Anthropic's Restricted Mythos in Tests - Gizmodo",
-      "summary": "Chinese AI Model Matches Anthropic's Restricted Mythos in Tests &nbsp;&nbsp; Gizmodo",
-      "date": "2026-12-09",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "Gizmodo",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTRQYkwyZ2EwNHNOeVpPai1vRm1sX2xFajFuQl9FU0tWT1VOd2VjSXMwUDlOVmNRcGJsbEZkdkdXUkxXMWRpUU5BOXM5QVVHMWE4RVo4YndOelY4bHdjZUtXamRvTG11WmlDNUVIZFhPbEVSekVpdDJxN1NMTFRhazBWWlZsalIyZG04eUVtOTZiNUpSNmlBTWhtYVJzUF9sRGktRmVKbm9taEV5TUVDYnVfUURmd09vVm9Nbzlpa2REMWYyZ3RnaXZFbE93V2tHWERFWHpn?oc=5"
-    },
-    {
-      "title": "China has a rival to Anthropic’s Mythos, UK tests show – and it’s open-weight - South China Morning Post",
-      "summary": "China has a rival to Anthropic’s Mythos, UK tests show – and it’s open-weight &nbsp;&nbsp; South China Morning Post",
-      "date": "2026-12-09",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "South China Morning Post",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3JMWXVHd21DN0l2SVNwcFY2QlhEc2d1b1IwdW5LdmxYSnpJYzBrbHE5RnpyWDl2MFFUN0tNUUl2UWNuemZLaEZ3T2lzTnl2UVg3ZDRfdXlWSDJuRGxBcEZDcm40YXZ2MDU0REh1aXBxdkxKaFdMSkk2dlB6ejdRVlRlR3RuVm1YMkJPaWREMDlxOTJvdGUxLVpFdHRJWHk3THNRV1V6ZG1KX3B3aWJreTBFVnU0NDYwY2hSTVhzaHJjdG41SmlZZFhGS2c0NmVjMlHSAdIBQVVfeXFMTlRWd2pHbHMxeWN5dUQybDdrMDdyVGtXZUhqVzVnWXBjRjVuM3JWMmY5bUZzT2tubVl1MUVDMnc1QnRhcE9xaHl2cUxmVzJpNTRna3pobTd5MFh6WDVsci1kNFZDQWxmLUhjYXlIbzlPWFBIdWNCZ3l6TC14WEdpRkdESEplNk5QeVV2MkJyeG9kZ0otc1JoLWc0alZvUVR4YjV0V1RpNkI1Qkw0WjVEQnlWZ1FmeHAtV3JjUkhFdjg2U3IyekhRWGVMWVE4ZHlzS3Jn?oc=5"
-    },
-    {
-      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models - WSJ",
-      "summary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models &nbsp;&nbsp; WSJ",
-      "date": "2026-12-09",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "WSJ",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5"
     }
   ]
 }
