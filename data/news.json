@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:45:00.940Z",
+  "generatedAt": "2026-12-16T19:55:26.281Z",
   "items": [
     {
       "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
@@ -26,18 +26,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5"
     },
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier - TechCrunch",
-      "summary": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier &nbsp;&nbsp; TechCrunch",
-      "date": "2026-11-30",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
-    },
-    {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
       "summary": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers &nbsp;&nbsp; TechCrunch",
       "date": "2026-12-12",
@@ -50,76 +38,88 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5"
     },
     {
-      "title": "Understanding the acceleration in AI capabilities - Anthropic",
-      "summary": "Understanding the acceleration in AI capabilities &nbsp;&nbsp; Anthropic",
-      "date": "2026-12-10",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier - TechCrunch",
+      "summary": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier &nbsp;&nbsp; TechCrunch",
+      "date": "2026-11-30",
       "company": "Anthropic",
       "related": "Anthropic",
       "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Anthropic",
-      "official": true,
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5"
+      "category": "Modelos fundacionales",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
     },
     {
-      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million - CNBC",
-      "summary": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million &nbsp;&nbsp; CNBC",
-      "date": "2026-12-15",
+      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+      "summary": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety &nbsp;&nbsp; CBS News",
+      "date": "2026-12-16",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "CBS News",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5"
+    },
+    {
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+      "summary": "States sue OpenAI, other AI firms alleging they launched dangerous technology &nbsp;&nbsp; The Washington Post",
+      "date": "2026-12-16",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "The Washington Post",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
+    },
+    {
+      "title": "Four states suing Anthropic, SpaceX, more tech giants over high-risk AI models: ‘Breakneck race to the AI bottom’ - New York Post",
+      "summary": "Four states suing Anthropic, SpaceX, more tech giants over high-risk AI models: ‘Breakneck race to the AI bottom’ &nbsp;&nbsp; New York Post",
+      "date": "2026-12-16",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "New York Post",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazBtSWl0ZW5Ca1ZXSGxDSWVMc0hqUTZmZmhFbWNPOGN4eXV0MmNQbVJhekRJVGVBNXZ4d3RLTWJWRTR4QWtwZXE4bFhsbHRjenlUUTlUYUZ5VnEybDVPOVJPdHpjcXY0RlhFTnVVTGhxRDA3UnJwZlI1RWsxY1NCajZPcTNRTjFMUzVuRHVBR21weERMQWRuZ3FSaHkwYjZ0U2tvSmo4dV9jcUNEUjJicDVsTjNHYlRXY1d6NGFLRmFxdWhOeHRTSF9HMWF2WGtM?oc=5"
+    },
+    {
+      "title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices - SiliconANGLE",
+      "summary": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices &nbsp;&nbsp; SiliconANGLE",
+      "date": "2026-12-16",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "SiliconANGLE",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWlWaEN6Y0xQTFZFTzhscTlsT043S2ZCX1RxbHRaQTl2aTdTN0dQcERUUkxGWG1XYmQ3aWdjbEVxYm9TY29ZajRSa3lOMzhnUEtob1hpYzJObW9lWDRnejVQUnIxUC1SeGlWZ0dnamNhS2dXaVp2dnRsOVNLVmtnRTliVk0yMGI3b2JDX2lwNlBCLW85dHkzQW9vM0hha1dpZWlpd29ad0ZtOTFmUkphM0hwcnZwQ0cwbURaT3U4YW01VEpJMk93?oc=5"
+    },
+    {
+      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com",
+      "summary": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents &nbsp;&nbsp; Bloomberg.com",
+      "date": "2026-12-16",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "Programación y agentes",
-      "source": "CNBC",
+      "source": "Bloomberg.com",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5"
     },
     {
-      "title": "OpenAI launches AI tool allowing users to control their computer by voice - Al Jazeera",
-      "summary": "OpenAI launches AI tool allowing users to control their computer by voice &nbsp;&nbsp; Al Jazeera",
-      "date": "2026-12-15",
+      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam - Tom's Hardware",
+      "summary": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam &nbsp;&nbsp; Tom's Hardware",
+      "date": "2026-12-16",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
-      "category": "Voz",
-      "source": "Al Jazeera",
+      "category": "Video",
+      "source": "Tom's Hardware",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5"
-    },
-    {
-      "title": "OpenAI launches Skydive as 'fastest way for AI to operate a computer' - The National",
-      "summary": "OpenAI launches Skydive as 'fastest way for AI to operate a computer' &nbsp;&nbsp; The National",
-      "date": "2026-12-15",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "The National",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjBKTktTWVZCZjlCZzRrYjRmQ1RsaWYxMTRtdGZsR0FxY1V3bGJBLS1fd3lWTm9QUzE3MnBTVExqOEN1dmVFYkgtMXM2VHpCU09wMDQxeXFkWFo2UTZacW1QRG1kUHBCTUFvWFpQZF90TWFaenRYT1MxZ2txa1J2Yi1CS1dZeUl1V1hXRWtkT1A3Y1c0a2Nud0phY2x3cTV6dHNKMnhJRDhtNU51YzE5QmlQbWNDUnY5c2VUaWE2LVVkVEU2VkdrWg?oc=5"
-    },
-    {
-      "title": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing - Unite.AI",
-      "summary": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing &nbsp;&nbsp; Unite.AI",
-      "date": "2026-12-15",
-      "company": "Google DeepMind",
-      "related": "Google DeepMind",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Unite.AI",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkZkY09ONWQ5Ml9EV2FFSmtUcHFheWhRWTlHRW9Yc18zS3ZKQ0ptRERpWnFBazBPMjV0MG8zYjVMdnNmQU42eEQzZXU1VjlQbFZuOC11d0daZFNaZVp4ZnFaMUVpOC1vMDJkNzJ6OTdvY1FKNTU1Y2FfMy0yR3FBVjNSS1ptUF9CWU1jZg?oc=5"
-    },
-    {
-      "title": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive - ZDNET",
-      "summary": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive &nbsp;&nbsp; ZDNET",
-      "date": "2026-12-15",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "ZDNET",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLUNkeUFpRmtzSUFyblppZVNCSWdIOHVLS3dZSHNjbWViam4zZEZCTEtiRV9Yb2VBRUU0UndQRWtaWEg3SVp0XzcyUnV6ZGFZcDJteUJUNUlGaC1ac0hrSl9ZZkdONUkzdV9HOUh3eHhLQ294aHZhd05scUZNaG5TSzF3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPalRtbDBLVmVUeFNMRDltT0JXTGFDbjlfZU91WGxqRk9BM25xXzlBZU03dlliTWJNT0N2UGNmUUx6LVhuaWJMMC1GUjAzdEdNQnlqUU1Dd0UtZlY0VjZ1N0ZvOEU3Z3E2WC1CaE5QbjBrZ1Jfc1F2T3c1WXJWeENWWlZKYlk4VDNUNkQ1OFhGMlJrY0puMFA3b0V4cG9pcTc1ZURRZ1J0SmtBYm9YTF9KSVdOU296SE1RWFJNaGdTY052R3MxeXFpMW9XX3gtbldXejJWd2prN0U1VDJoSVBlMGx1cHppbTFaWTZaNU0yOS1aYncyanFyR2ZWV1Azb0pUeHlMcUhnanVjVFJ3eHphMU5mTkQ1R1hJazFiZjB5VFVyY0ZkWkJYdVNFS2dfODRTLW8zaFRvSTZubVMzdmNEa01udWlZOXREWUhJZDBCVHF1Q0tLWFdGR2dR?oc=5"
     }
   ]
 }
