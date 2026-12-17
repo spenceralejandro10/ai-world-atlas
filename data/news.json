@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-16T19:55:26.281Z",
+  "generatedAt": "2026-12-17T16:35:09.505Z",
   "items": [
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
+      "summary": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-17",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5"
+    },
+    {
+      "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports - Reuters",
+      "summary": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports &nbsp;&nbsp; Reuters",
+      "date": "2026-12-17",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium &nbsp;&nbsp; blog.google",
+      "date": "2026-12-16",
+      "company": "Google DeepMind",
+      "related": "Google DeepMind",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "blog.google",
+      "official": true,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model - TechCrunch",
+      "summary": "Google launches Titanium, its first dedicated frontier cyber model &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-16",
+      "company": "",
+      "related": "",
+      "region": "Global",
+      "category": "Modelos fundacionales",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNSalBoSUc3Nl9xSjF0UzVCT1BNWHVsN3E2Y213Q0tDam0yTExoaXVtSEhrX3UtM2gxbUxKcmhPcGFiWHZqREt4TUdYSDVsZ044VnMySjdDb0hqZGNNdTlrUkhvX3VaeTAzdkp3Y0dYc1NFc1h5eXR0V0FicnEtdlJFdEJySGRHZXp6Q1N1RURVanpyaC1SZ2VtRlE4YzR1WkE?oc=5"
+    },
     {
       "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
       "summary": "Anthropic Economic Index report: Undercurrents &nbsp;&nbsp; Anthropic",
@@ -14,28 +62,40 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5"
     },
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find - TechCrunch",
-      "summary": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-01",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
+      "title": "AI agents are running into a busywork problem - TechCrunch",
+      "summary": "AI agents are running into a busywork problem &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-15",
+      "company": "",
+      "related": "",
+      "region": "Global",
       "category": "Programación y agentes",
       "source": "TechCrunch",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5"
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
-      "summary": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-12",
+      "title": "Mistral unveils new AI model for car crash simulation - Reuters",
+      "summary": "Mistral unveils new AI model for car crash simulation &nbsp;&nbsp; Reuters",
+      "date": "2026-12-03",
+      "company": "Mistral",
+      "related": "Mistral",
+      "region": "Europa",
+      "category": "Modelos fundacionales",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5"
+    },
+    {
+      "title": "Meet Skydive - OpenAI",
+      "summary": "Meet Skydive &nbsp;&nbsp; OpenAI",
+      "date": "2026-12-14",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "IA",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5"
+      "source": "OpenAI",
+      "official": true,
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5"
     },
     {
       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier - TechCrunch",
@@ -50,21 +110,9 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5"
     },
     {
-      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
-      "summary": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety &nbsp;&nbsp; CBS News",
-      "date": "2026-12-16",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "CBS News",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5"
-    },
-    {
       "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
       "summary": "States sue OpenAI, other AI firms alleging they launched dangerous technology &nbsp;&nbsp; The Washington Post",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
@@ -72,54 +120,6 @@
       "source": "The Washington Post",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
-    },
-    {
-      "title": "Four states suing Anthropic, SpaceX, more tech giants over high-risk AI models: ‘Breakneck race to the AI bottom’ - New York Post",
-      "summary": "Four states suing Anthropic, SpaceX, more tech giants over high-risk AI models: ‘Breakneck race to the AI bottom’ &nbsp;&nbsp; New York Post",
-      "date": "2026-12-16",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "New York Post",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazBtSWl0ZW5Ca1ZXSGxDSWVMc0hqUTZmZmhFbWNPOGN4eXV0MmNQbVJhekRJVGVBNXZ4d3RLTWJWRTR4QWtwZXE4bFhsbHRjenlUUTlUYUZ5VnEybDVPOVJPdHpjcXY0RlhFTnVVTGhxRDA3UnJwZlI1RWsxY1NCajZPcTNRTjFMUzVuRHVBR21weERMQWRuZ3FSaHkwYjZ0U2tvSmo4dV9jcUNEUjJicDVsTjNHYlRXY1d6NGFLRmFxdWhOeHRTSF9HMWF2WGtM?oc=5"
-    },
-    {
-      "title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices - SiliconANGLE",
-      "summary": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices &nbsp;&nbsp; SiliconANGLE",
-      "date": "2026-12-16",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "SiliconANGLE",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWlWaEN6Y0xQTFZFTzhscTlsT043S2ZCX1RxbHRaQTl2aTdTN0dQcERUUkxGWG1XYmQ3aWdjbEVxYm9TY29ZajRSa3lOMzhnUEtob1hpYzJObW9lWDRnejVQUnIxUC1SeGlWZ0dnamNhS2dXaVp2dnRsOVNLVmtnRTliVk0yMGI3b2JDX2lwNlBCLW85dHkzQW9vM0hha1dpZWlpd29ad0ZtOTFmUkphM0hwcnZwQ0cwbURaT3U4YW01VEpJMk93?oc=5"
-    },
-    {
-      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com",
-      "summary": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents &nbsp;&nbsp; Bloomberg.com",
-      "date": "2026-12-16",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "Bloomberg.com",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5"
-    },
-    {
-      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam - Tom's Hardware",
-      "summary": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam &nbsp;&nbsp; Tom's Hardware",
-      "date": "2026-12-16",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Video",
-      "source": "Tom's Hardware",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPalRtbDBLVmVUeFNMRDltT0JXTGFDbjlfZU91WGxqRk9BM25xXzlBZU03dlliTWJNT0N2UGNmUUx6LVhuaWJMMC1GUjAzdEdNQnlqUU1Dd0UtZlY0VjZ1N0ZvOEU3Z3E2WC1CaE5QbjBrZ1Jfc1F2T3c1WXJWeENWWlZKYlk4VDNUNkQ1OFhGMlJrY0puMFA3b0V4cG9pcTc1ZURRZ1J0SmtBYm9YTF9KSVdOU296SE1RWFJNaGdTY052R3MxeXFpMW9XX3gtbldXejJWd2prN0U1VDJoSVBlMGx1cHppbTFaWTZaNU0yOS1aYncyanFyR2ZWV1Azb0pUeHlMcUhnanVjVFJ3eHphMU5mTkQ1R1hJazFiZjB5VFVyY0ZkWkJYdVNFS2dfODRTLW8zaFRvSTZubVMzdmNEa01udWlZOXREWUhJZDBCVHF1Q0tLWFdGR2dR?oc=5"
     }
   ]
 }
