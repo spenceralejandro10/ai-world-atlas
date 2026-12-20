@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:28:25.132Z",
+  "generatedAt": "2026-12-20T15:41:29.289Z",
   "items": [
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
@@ -26,6 +26,18 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
     },
     {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics - The Verge",
+      "summary": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics &nbsp;&nbsp; The Verge",
+      "date": "2026-12-20",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "The Verge",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5"
+    },
+    {
       "title": "Expanding our safeguards on AI research - Anthropic",
       "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
       "date": "2026-12-19",
@@ -36,6 +48,18 @@
       "source": "Anthropic",
       "official": true,
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
+      "summary": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-19",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5"
     },
     {
       "title": "Anthropic expands Claude safeguards on AI research - Reuters",
@@ -50,42 +74,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. - TechCrunch",
-      "summary": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-18",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Video",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
-      "summary": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-17",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice - TechCrunch",
-      "summary": "Claude will now let you trigger tasks and write emails by voice &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-17",
-      "company": "",
-      "related": "",
-      "region": "Global",
-      "category": "Voz",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhnRWxvZXFBMkdKeXpZLW1Sc1ZTZlc2cnkzb05PeTV5dWVwSFFaRTF2dzZsVTZ6eTNRN3Z3RGZjak9TWTdaMUlmWnU4dy1MYUtRTUpCYlBHSWlibDhDLUYyWkhiVWZFUU94RW5rcU1uWTdHdDg4Q2tua0VvTnp1MllyczhJWWM2dUxtOUlST05tcjJtRHZXWExmaWZ1M2s?oc=5"
-    },
-    {
       "title": "Mistral 5. Nano and Flash - Mistral AI",
       "summary": "Mistral 5. Nano and Flash &nbsp;&nbsp; Mistral AI",
       "date": "2026-12-17",
@@ -98,16 +86,16 @@
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5"
     },
     {
-      "title": "AI agents are running into a busywork problem - TechCrunch",
-      "summary": "AI agents are running into a busywork problem &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-15",
-      "company": "",
-      "related": "",
-      "region": "Global",
-      "category": "Programación y agentes",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says - TechCrunch",
+      "summary": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-17",
+      "company": "SpaceXAI / xAI",
+      "related": "SpaceXAI / xAI",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
       "source": "TechCrunch",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWRvVFBjUGxaaUJPZzJlOU5kSFV1RHZsNkFmT0NEQ2h1aXlQMk9tQnM2UUJ6dG5JTUZvd1dDM2xiMEE3M3FqWmJUT1B2MDVlQm1KYUtYQ1ctTXRQeDZYeTBFbXBPR3NLQ2tPTzhhWTVVZnFWWWx0LUhGa2l2aHY3YnRGckZYNGFiRDdGU1kzS09wSTAtVDBSRnUwYnJwbUJKZXgwVTU0d1lFWllkR1ozcmw4RQ?oc=5"
     },
     {
       "title": "Mistral unveils new AI model for car crash simulation - Reuters",
@@ -120,6 +108,18 @@
       "source": "Reuters",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5"
+    },
+    {
+      "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture - Unite.AI",
+      "summary": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture &nbsp;&nbsp; Unite.AI",
+      "date": "2026-12-20",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "Unite.AI",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5"
     }
   ]
 }
