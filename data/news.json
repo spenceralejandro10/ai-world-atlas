@@ -1,41 +1,29 @@
 {
-  "generatedAt": "2026-12-21T19:49:13.900Z",
+  "generatedAt": "2026-12-22T17:33:20.565Z",
   "items": [
     {
-      "title": "Introducing OpenAI Voyager - OpenAI",
-      "summary": "Introducing OpenAI Voyager &nbsp;&nbsp; OpenAI",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 &nbsp;&nbsp; Anthropic",
       "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
       "category": "IA",
+      "source": "Anthropic",
+      "official": true,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak &nbsp;&nbsp; OpenAI",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
       "source": "OpenAI",
       "official": true,
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model - TechCrunch",
-      "summary": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Video",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5"
-    },
-    {
-      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
-      "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script &nbsp;&nbsp; Reuters",
-      "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5"
     },
     {
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence - TechCrunch",
@@ -48,30 +36,6 @@
       "source": "TechCrunch",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5"
-    },
-    {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
-      "summary": "OpenAI halts experiment after AI agents pursue own goals including group wedding &nbsp;&nbsp; Reuters",
-      "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills - TechCrunch",
-      "summary": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-21",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTB0MzJiQjZhQ3hXSVJvdmItbXFzVU9WZWhjeVo1eUExNmR0aFF2b08tcEMxRHgxZEhTWGR4NFRHRS05Mm5BMlVORmh2VmVFMGNfZlVrRmQ3OC1zdFJGTjZVUEYxczJZMDdTNVRCX0oxM3hDcDFGekwzZ2cwOG9zM25XUkpIbFozcGotMlFENnJ3Sm5CYXJDdjhfUnhaRDY2VzlnaTBUMA?oc=5"
     },
     {
       "title": "Anthropic debuts new models with controversial restrictions on AI research - The Verge",
@@ -98,28 +62,64 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
     },
     {
-      "title": "Introducing GPT‑6.3 Astra - OpenAI",
-      "summary": "Introducing GPT‑6.3 Astra &nbsp;&nbsp; OpenAI",
-      "date": "2026-12-11",
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters",
+      "summary": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement &nbsp;&nbsp; Reuters",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5"
+    },
+    {
+      "title": "Mistral Discovery: Open Science Research Team - Mistral AI",
+      "summary": "Mistral Discovery: Open Science Research Team &nbsp;&nbsp; Mistral AI",
+      "date": "2026-12-22",
+      "company": "Mistral",
+      "related": "Mistral",
+      "region": "Europa",
+      "category": "IA",
+      "source": "Mistral AI",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement - Anthropic",
+      "summary": "Piloting a speed limit on AI self-improvement &nbsp;&nbsp; Anthropic",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "IA",
+      "source": "Anthropic",
+      "official": true,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems - OpenAI",
+      "summary": "GPT-Ada helps physicists make progress on decades-old problems &nbsp;&nbsp; OpenAI",
+      "date": "2026-12-21",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "IA",
       "source": "OpenAI",
       "official": true,
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5"
     },
     {
-      "title": "OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots - TechCrunch",
-      "summary": "OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
+      "date": "2026-12-19",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
       "category": "IA",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXFnemY3aGF6eVRGb2RSWms1ZHRrMktISnFldEtWWE9CTGlkM2U2Q2I4ZWxEWWtaYjA5MjRfWTZJb0kwakEwUjIzRzR2UXl2SzJEWGtNX3pHOFVhZ3Bqc1hCWWZFNV93UEF4RUxxazduSnpLc0xvUl9USS1HcFZsb1BBNjF3cHRtZXpPeXBxR3dZR2lQVkF6WlBCY2w0R1RYZHhNaUJiY1E5bVlvMnhWZkY0dTAtd3h5ZGZWdGdyT0FTYXlHN0E?oc=5"
+      "source": "Anthropic",
+      "official": true,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
     }
   ]
 }
