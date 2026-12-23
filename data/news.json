@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-22T17:33:20.565Z",
+  "generatedAt": "2026-12-23T17:17:14.233Z",
   "items": [
+    {
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+      "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says &nbsp;&nbsp; Reuters",
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5"
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn - The Verge",
+      "summary": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn &nbsp;&nbsp; The Verge",
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "The Verge",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5"
+    },
     {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
       "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 &nbsp;&nbsp; Anthropic",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "company": "Anthropic",
       "related": "Anthropic",
       "region": "Estados Unidos / Global",
@@ -12,18 +36,6 @@
       "source": "Anthropic",
       "official": true,
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
-      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak &nbsp;&nbsp; OpenAI",
-      "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "OpenAI",
-      "official": true,
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5"
     },
     {
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence - TechCrunch",
@@ -38,6 +50,18 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5"
     },
     {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak &nbsp;&nbsp; OpenAI",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "OpenAI",
+      "official": true,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5"
+    },
+    {
       "title": "Anthropic debuts new models with controversial restrictions on AI research - The Verge",
       "summary": "Anthropic debuts new models with controversial restrictions on AI research &nbsp;&nbsp; The Verge",
       "date": "2026-12-21",
@@ -48,6 +72,30 @@
       "source": "The Verge",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills - TechCrunch",
+      "summary": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTB0MzJiQjZhQ3hXSVJvdmItbXFzVU9WZWhjeVo1eUExNmR0aFF2b08tcEMxRHgxZEhTWGR4NFRHRS05Mm5BMlVORmh2VmVFMGNfZlVrRmQ3OC1zdFJGTjZVUEYxczJZMDdTNVRCX0oxM3hDcDFGekwzZ2cwOG9zM25XUkpIbFozcGotMlFENnJ3Sm5CYXJDdjhfUnhaRDY2VzlnaTBUMA?oc=5"
+    },
+    {
+      "title": "Licensable picture: Photo Illustrations - Mistral AI Introduces Its Mistral 5 Nano And Flash Artificial Intelligence Models - Reuters Connect",
+      "summary": "Licensable picture: Photo Illustrations - Mistral AI Introduces Its Mistral 5 Nano And Flash Artificial Intelligence Models &nbsp;&nbsp; Reuters Connect",
+      "date": "2026-12-18",
+      "company": "Mistral",
+      "related": "Mistral",
+      "region": "Europa",
+      "category": "Modelos fundacionales",
+      "source": "Reuters Connect",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPR2VvUEFFSGtfVGFnaUVhdFh5VkI0YkF2NV9wVmcxZzJQb2V2SlBpa0pxOTBBZ2pmTDhxYllmLVVkWnlYLXB4d0hGcU0xYVZ4QW1Ga0RfM3M0ZGk5OWdBMER0UnRwWlN5QW10UHhwWFpzNm44UVE5aV9QaTYyeG1tb3NqTnR0Uk5DeFliMER2WGJZOFNfQ3NvdHNhTktVRE0xemFkVEtnczhhYjZvUUNEdC1oVEtHMXYxY1p6czE3elo4eW50MlFzV29td2xEM3ZuVS1Ic3hzcGM2aHBoVVMwNXdfOXdWenNLSGdsdURKdzB2Z0hUQWtOdVBjMUkzdTY3N0Vicl9FNm8ydHBmQ01pMGFXZThZRnRqMnU2OGpJVVZMYV9FM3ZB?oc=5"
     },
     {
       "title": "Mistral takes aim at China’s open AI dominance with 2 new models - TechCrunch",
@@ -62,64 +110,16 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
     },
     {
-      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters",
-      "summary": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement &nbsp;&nbsp; Reuters",
+      "title": "How AI is changing AI research - Anthropic",
+      "summary": "How AI is changing AI research &nbsp;&nbsp; Anthropic",
       "date": "2026-12-22",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5"
-    },
-    {
-      "title": "Mistral Discovery: Open Science Research Team - Mistral AI",
-      "summary": "Mistral Discovery: Open Science Research Team &nbsp;&nbsp; Mistral AI",
-      "date": "2026-12-22",
-      "company": "Mistral",
-      "related": "Mistral",
-      "region": "Europa",
-      "category": "IA",
-      "source": "Mistral AI",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5"
-    },
-    {
-      "title": "Piloting a speed limit on AI self-improvement - Anthropic",
-      "summary": "Piloting a speed limit on AI self-improvement &nbsp;&nbsp; Anthropic",
-      "date": "2026-12-21",
       "company": "Anthropic",
       "related": "Anthropic",
       "region": "Estados Unidos / Global",
       "category": "IA",
       "source": "Anthropic",
       "official": true,
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems - OpenAI",
-      "summary": "GPT-Ada helps physicists make progress on decades-old problems &nbsp;&nbsp; OpenAI",
-      "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "OpenAI",
-      "official": true,
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5"
-    },
-    {
-      "title": "Expanding our safeguards on AI research - Anthropic",
-      "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
-      "date": "2026-12-19",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Anthropic",
-      "official": true,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5"
     }
   ]
 }
