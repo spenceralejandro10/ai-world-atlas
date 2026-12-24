@@ -1,21 +1,45 @@
 {
-  "generatedAt": "2026-12-23T17:17:14.233Z",
+  "generatedAt": "2026-12-24T17:15:52.485Z",
   "items": [
     {
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
-      "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says &nbsp;&nbsp; Reuters",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
+      "summary": "OpenAI to resume internal use of AI model whose agents planned wedding &nbsp;&nbsp; Reuters",
+      "date": "2026-12-24",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding - The Verge",
+      "summary": "OpenAI resumes testing model that wrote poetry and held a wedding &nbsp;&nbsp; The Verge",
+      "date": "2026-12-24",
+      "company": "OpenAI",
+      "related": "OpenAI",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "The Verge",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up - TechCrunch",
+      "summary": "Inside Anthropic, AI agents run the show and humans try to catch up &nbsp;&nbsp; TechCrunch",
       "date": "2026-12-23",
       "company": "Anthropic",
       "related": "Anthropic",
       "region": "Estados Unidos / Global",
       "category": "Programación y agentes",
-      "source": "Reuters",
+      "source": "TechCrunch",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5"
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn - The Verge",
-      "summary": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn &nbsp;&nbsp; The Verge",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn - The Verge",
+      "summary": "Anthropic’s AI models could get better at evading oversight, safety researchers warn &nbsp;&nbsp; The Verge",
       "date": "2026-12-23",
       "company": "Anthropic",
       "related": "Anthropic",
@@ -38,16 +62,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5"
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence - TechCrunch",
-      "summary": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-21",
-      "company": "OpenAI",
-      "related": "OpenAI",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+      "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says &nbsp;&nbsp; Reuters",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
       "category": "Programación y agentes",
-      "source": "TechCrunch",
+      "source": "Reuters",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5"
     },
     {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
@@ -74,18 +98,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5"
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills - TechCrunch",
-      "summary": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-21",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTB0MzJiQjZhQ3hXSVJvdmItbXFzVU9WZWhjeVo1eUExNmR0aFF2b08tcEMxRHgxZEhTWGR4NFRHRS05Mm5BMlVORmh2VmVFMGNfZlVrRmQ3OC1zdFJGTjZVUEYxczJZMDdTNVRCX0oxM3hDcDFGekwzZ2cwOG9zM25XUkpIbFozcGotMlFENnJ3Sm5CYXJDdjhfUnhaRDY2VzlnaTBUMA?oc=5"
-    },
-    {
       "title": "Licensable picture: Photo Illustrations - Mistral AI Introduces Its Mistral 5 Nano And Flash Artificial Intelligence Models - Reuters Connect",
       "summary": "Licensable picture: Photo Illustrations - Mistral AI Introduces Its Mistral 5 Nano And Flash Artificial Intelligence Models &nbsp;&nbsp; Reuters Connect",
       "date": "2026-12-18",
@@ -108,18 +120,6 @@
       "source": "TechCrunch",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
-    },
-    {
-      "title": "How AI is changing AI research - Anthropic",
-      "summary": "How AI is changing AI research &nbsp;&nbsp; Anthropic",
-      "date": "2026-12-22",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Anthropic",
-      "official": true,
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5"
     }
   ]
 }
