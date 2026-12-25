@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-24T17:15:52.485Z",
+  "generatedAt": "2026-12-25T17:14:19.779Z",
   "items": [
     {
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
-      "summary": "OpenAI to resume internal use of AI model whose agents planned wedding &nbsp;&nbsp; Reuters",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch",
+      "summary": "In defense of OpenAI’s anti-capitalist poet AI agents &nbsp;&nbsp; TechCrunch",
       "date": "2026-12-24",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
       "category": "Programación y agentes",
-      "source": "Reuters",
+      "source": "TechCrunch",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5"
     },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding - The Verge",
@@ -26,18 +26,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up - TechCrunch",
-      "summary": "Inside Anthropic, AI agents run the show and humans try to catch up &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-23",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5"
-    },
-    {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn - The Verge",
       "summary": "Anthropic’s AI models could get better at evading oversight, safety researchers warn &nbsp;&nbsp; The Verge",
       "date": "2026-12-23",
@@ -48,6 +36,18 @@
       "source": "The Verge",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up - TechCrunch",
+      "summary": "Inside Anthropic, AI agents run the show and humans try to catch up &nbsp;&nbsp; TechCrunch",
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "TechCrunch",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5"
     },
     {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
@@ -86,6 +86,18 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5"
     },
     {
+      "title": "Bringing real-time security oversight to AI agents - Google DeepMind",
+      "summary": "Bringing real-time security oversight to AI agents &nbsp;&nbsp; Google DeepMind",
+      "date": "2026-12-21",
+      "company": "Google DeepMind",
+      "related": "Google DeepMind",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Google DeepMind",
+      "official": true,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5"
+    },
+    {
       "title": "Anthropic debuts new models with controversial restrictions on AI research - The Verge",
       "summary": "Anthropic debuts new models with controversial restrictions on AI research &nbsp;&nbsp; The Verge",
       "date": "2026-12-21",
@@ -108,18 +120,6 @@
       "source": "Reuters Connect",
       "official": false,
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPR2VvUEFFSGtfVGFnaUVhdFh5VkI0YkF2NV9wVmcxZzJQb2V2SlBpa0pxOTBBZ2pmTDhxYllmLVVkWnlYLXB4d0hGcU0xYVZ4QW1Ga0RfM3M0ZGk5OWdBMER0UnRwWlN5QW10UHhwWFpzNm44UVE5aV9QaTYyeG1tb3NqTnR0Uk5DeFliMER2WGJZOFNfQ3NvdHNhTktVRE0xemFkVEtnczhhYjZvUUNEdC1oVEtHMXYxY1p6czE3elo4eW50MlFzV29td2xEM3ZuVS1Ic3hzcGM2aHBoVVMwNXdfOXdWenNLSGdsdURKdzB2Z0hUQWtOdVBjMUkzdTY3N0Vicl9FNm8ydHBmQ01pMGFXZThZRnRqMnU2OGpJVVZMYV9FM3ZB?oc=5"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models - TechCrunch",
-      "summary": "Mistral takes aim at China’s open AI dominance with 2 new models &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-17",
-      "company": "Mistral",
-      "related": "Mistral",
-      "region": "Europa",
-      "category": "Modelos fundacionales",
-      "source": "TechCrunch",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
     }
   ]
 }
