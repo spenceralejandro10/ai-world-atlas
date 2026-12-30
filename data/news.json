@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-29T18:01:04.588Z",
+  "generatedAt": "2026-12-30T17:40:38.123Z",
   "items": [
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+      "summary": "Google says hacker stole code of two Gemini AI models in data breach &nbsp;&nbsp; Reuters",
+      "date": "2026-12-29",
+      "company": "Google DeepMind",
+      "related": "Google DeepMind",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Reuters",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up - TechCrunch",
       "summary": "Inside Anthropic, AI agents run the show and humans try to catch up &nbsp;&nbsp; TechCrunch",
@@ -26,16 +38,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5"
     },
     {
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 &nbsp;&nbsp; Anthropic",
+      "title": "Bringing real-time security oversight to AI agents - Google DeepMind",
+      "summary": "Bringing real-time security oversight to AI agents &nbsp;&nbsp; Google DeepMind",
       "date": "2026-12-21",
-      "company": "Anthropic",
-      "related": "Anthropic",
+      "company": "Google DeepMind",
+      "related": "Google DeepMind",
       "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Anthropic",
+      "category": "Programación y agentes",
+      "source": "Google DeepMind",
       "official": true,
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5"
     },
     {
       "title": "Video illustrations - Mistral AI introduces its Mistral 5 Nano and Flash artificial intelligence models - 12/18/2026 - Reuters Connect",
@@ -74,52 +86,40 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5"
     },
     {
-      "title": "Nvidia takes on OpenAI and Anthropic in the AI model market - Universe Space Tech",
-      "summary": "Nvidia takes on OpenAI and Anthropic in the AI model market &nbsp;&nbsp; Universe Space Tech",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 - TechCrunch",
+      "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 &nbsp;&nbsp; TechCrunch",
       "date": "2026-12-28",
       "company": "OpenAI",
       "related": "OpenAI",
       "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "Universe Space Tech",
+      "category": "IA",
+      "source": "TechCrunch",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzNXR3p6alVKMGVkaGIzaUFEbEp1VTV3N1o5Rjh4SmV1NFRWOWFkZWZCZEtzM3FQcHIwRmx5TUFfRWdVaWRxT2I2S0J5NnEtVkRJNEQtRE0xQ3M5VFVaTGU3T1hkay1Ram1kNUFFTUVaQUg5dl9JRXZXZ1V6V1d3WFkxeEM2TGkwNFV2d2t2STlSVlpqUVVz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOE9SdlU0amFSNnA3ZDhRLV9vb2R0cFFBeTh3TWpsbUd2S2lYVktYQWZZQmN6Q3lSZEx6ZkJTYkZnVHJZVXhVMWZGZjJkVktpem5WNVlrdFE0MzdYVFBqSVpQakVlc1ZGaWwwMjBLQ18tNDFmQjJGUzlQLXFmUHdVSkRIQUdTck5vMWNjejRRSl9DZDRCVnF3bW1KWmpwaE5B?oc=5"
     },
     {
-      "title": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers - Yahoo Finance",
-      "summary": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers &nbsp;&nbsp; Yahoo Finance",
-      "date": "2026-12-28",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "Yahoo Finance",
+      "title": "France's Mistral says security incident hit sandboxes - Reuters",
+      "summary": "France's Mistral says security incident hit sandboxes &nbsp;&nbsp; Reuters",
+      "date": "2026-12-27",
+      "company": "Mistral",
+      "related": "Mistral",
+      "region": "Europa",
+      "category": "IA",
+      "source": "Reuters",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEQ4NTJXS0htWkd4QWpjek9Tdkh1SGluU2xZOVBrOGVudUN1VmVXNzhZTGd0MlNkUEt5SURBeDY3eXBmNmU0WGVNVExLRXVtYTYxbnNzdmUtVW83TnVIQ3JwcHZkUFpQRVA3V2ZzUUZaS3FoaGdYazVLOU9ZMnVqdWpDRlRPZVM0WjRUZ1JpYy1HUzJfVHhZRjdSOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5"
     },
     {
-      "title": "Anthropic Revised Security Rules About 8 Days Before Opus 4 Launch - Forbes Middle East",
-      "summary": "Anthropic Revised Security Rules About 8 Days Before Opus 4 Launch &nbsp;&nbsp; Forbes Middle East",
-      "date": "2026-12-28",
+      "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says - Bloomberg.com",
+      "summary": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says &nbsp;&nbsp; Bloomberg.com",
+      "date": "2026-12-30",
       "company": "Anthropic",
       "related": "Anthropic",
       "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Forbes Middle East",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQzhJNlhDRnhTY3pHX2pjUm5jZy1MYkhNXzBCU0xyT3N1bzc4VU95S1RMWlhjaGRqNG40emZqdkJzYjhCck1QRFBDQkxKbWVRbTY5MWQyVGQ5X3owaFQzWWVScFdfa1k2cWJ4ZGNJMUhOWHNsV3N2SUI2d3Zuc3UwNWhGRlh2X0RrcldFcXV0Qm1MWlpJM2hfdjdfWlV0VlJMRi1nYVVacUtEdmhObk5FTjNHN08ta3N3QmtZN0xzX0ZHMExTaDV1T0tOT2JzUnM3eERmM2lmbkdVeFYzcG5xQS04dGkyQWhtNGlv?oc=5"
-    },
-    {
-      "title": "Explained: Why Google has joined OpenAI and Anthropic in putting guardrails on AI models' cryptography capabilities - Fortune India",
-      "summary": "Explained: Why Google has joined OpenAI and Anthropic in putting guardrails on AI models' cryptography capabilities &nbsp;&nbsp; Fortune India",
-      "date": "2026-12-28",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
       "category": "Modelos fundacionales",
-      "source": "Fortune India",
+      "source": "Bloomberg.com",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcTRUMnRTWjhlZlhESEFDZi1LbEtiQS1EMlUwSGhCYVMwNGpkU0NHTmNNelNfQ2pZMDZqX0k2cFVBc3c1Y1pSYVV3dm56QmF6c2FadEJOQThnejNQSjhSZllIX0tVVlo4bGs0N0dDMFVVVHgza2RqSVN6NXhVcVBNbTF1T081ckh2SGRKTUVyNUx1LUdGZFVNbnY2eGZtbHZnN0pySmpVZFdHdncwMEU5UmQ3SmwzR1VtbTBhSVBfVlg2YXlpZlBRTEJGT2ktNjhLbldMckxIbHN5bHBvZkZxa3Fyak1FWGM0V01oWTNZblk2Z9IB_wFBVV95cUxNd1g3cWRLN05rUnFsMlA4RDIzUnF1ZE9oN0w0dE5hcjhqUHktLVJzM2tRdkV6a2pNTzkyS3N5QnNJaUhqOEhCUDM0aUtLR093Tmtxd0xRV1pKeHBCZ1FXd0RUblRoZm9pUGwxUTEzaGRRY1RaZ3ZFdXhVMkpWMmVaVjZyb01RX3pqQTlFaE1Gdy1PY1NJal90bjljOFljOUZtdEdBYlJzd2R1ZGFraTF2Sk1QUU4tQ2xJYWJPY2FwQ1NLWTR4WG8xdXFEVnhaLXVFSTk5RHRoNFBwdnd4M1psZHpRSUU5ZG1OREhHYkFRRUdPcmJmaHlzdVZ2T1RCMU0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
     }
   ]
 }
