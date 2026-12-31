@@ -1,65 +1,29 @@
 {
-  "generatedAt": "2026-12-30T17:40:38.123Z",
+  "generatedAt": "2026-12-31T17:54:25.247Z",
   "items": [
     {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-      "summary": "Google says hacker stole code of two Gemini AI models in data breach &nbsp;&nbsp; Reuters",
-      "date": "2026-12-29",
-      "company": "Google DeepMind",
-      "related": "Google DeepMind",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters",
+      "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says &nbsp;&nbsp; Reuters",
+      "date": "2026-12-31",
+      "company": "Anthropic",
+      "related": "Anthropic",
       "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
+      "category": "IA",
       "source": "Reuters",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up - TechCrunch",
-      "summary": "Inside Anthropic, AI agents run the show and humans try to catch up &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-23",
+      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters",
+      "summary": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute &nbsp;&nbsp; Reuters",
+      "date": "2026-12-30",
       "company": "Anthropic",
       "related": "Anthropic",
       "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "TechCrunch",
+      "category": "IA",
+      "source": "Reuters",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5"
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn - The Verge",
-      "summary": "Anthropic’s AI models could get better at evading oversight, safety researchers warn &nbsp;&nbsp; The Verge",
-      "date": "2026-12-23",
-      "company": "Anthropic",
-      "related": "Anthropic",
-      "region": "Estados Unidos / Global",
-      "category": "Modelos fundacionales",
-      "source": "The Verge",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents - Google DeepMind",
-      "summary": "Bringing real-time security oversight to AI agents &nbsp;&nbsp; Google DeepMind",
-      "date": "2026-12-21",
-      "company": "Google DeepMind",
-      "related": "Google DeepMind",
-      "region": "Estados Unidos / Global",
-      "category": "Programación y agentes",
-      "source": "Google DeepMind",
-      "official": true,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5"
-    },
-    {
-      "title": "Video illustrations - Mistral AI introduces its Mistral 5 Nano and Flash artificial intelligence models - 12/18/2026 - Reuters Connect",
-      "summary": "Video illustrations - Mistral AI introduces its Mistral 5 Nano and Flash artificial intelligence models - 12/18/2026 &nbsp;&nbsp; Reuters Connect",
-      "date": "2026-12-19",
-      "company": "Mistral",
-      "related": "Mistral",
-      "region": "Europa",
-      "category": "Video",
-      "source": "Reuters Connect",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPWEFBQjRKNlBmMFJ4Z2RYRVlVNlpqSTBuLXQtbDNGZTFZNEtGVDlGajNTcU0xd3ZFUFo2V3l0cWVtcnFoakk1UUJ5QjV2X19NZGl3MFR3TVA3d0ZBRTZ4amlCZnlwZUdjRUM0ZU5McmlXR2dvQmV6QnRYSjFqcl9yWWo0NGlDVko1RDNqUXk2TTJsbTJWQS1aYjRuWkVsSk5MY3BTbi1BUkdBaTFHY2FXLURvYzlDZU13eEtPYkdyVHZKWmFmYkZYZ0NGYmhiN3ZBTEJIby1na3F1UkFaM0pMR2ZqYnlUZkIxZFF6bDhYSGlLVVE4T0NTTGJ3OW9zS1NWWDZyd3lPT0xOSlN1SHJ1U3p0c21YYUZ1UDJGU2lRSnFDdXB5eG5hQ1pCT09DUHFtcjdkRGUtekFfVjJfcGpXd3FRVE9MU3NaeEE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
     },
     {
       "title": "Mistral takes aim at China’s open AI dominance with 2 new models - TechCrunch",
@@ -74,18 +38,6 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
     },
     {
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
-      "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show &nbsp;&nbsp; Reuters",
-      "date": "2026-12-28",
-      "company": "OpenAI",
-      "related": "OpenAI",
-      "region": "Estados Unidos / Global",
-      "category": "IA",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5"
-    },
-    {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 - TechCrunch",
       "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 &nbsp;&nbsp; TechCrunch",
       "date": "2026-12-28",
@@ -98,28 +50,76 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOE9SdlU0amFSNnA3ZDhRLV9vb2R0cFFBeTh3TWpsbUd2S2lYVktYQWZZQmN6Q3lSZEx6ZkJTYkZnVHJZVXhVMWZGZjJkVktpem5WNVlrdFE0MzdYVFBqSVpQakVlc1ZGaWwwMjBLQ18tNDFmQjJGUzlQLXFmUHdVSkRIQUdTck5vMWNjejRRSl9DZDRCVnF3bW1KWmpwaE5B?oc=5"
     },
     {
-      "title": "France's Mistral says security incident hit sandboxes - Reuters",
-      "summary": "France's Mistral says security incident hit sandboxes &nbsp;&nbsp; Reuters",
-      "date": "2026-12-27",
-      "company": "Mistral",
-      "related": "Mistral",
-      "region": "Europa",
-      "category": "IA",
-      "source": "Reuters",
-      "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5"
-    },
-    {
-      "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says - Bloomberg.com",
-      "summary": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says &nbsp;&nbsp; Bloomberg.com",
-      "date": "2026-12-30",
+      "title": "Anthropic Foils Hacking Attempts Amid Google AI Model Breach - Global Banking & Finance Review",
+      "summary": "Anthropic Foils Hacking Attempts Amid Google AI Model Breach &nbsp;&nbsp; Global Banking & Finance Review",
+      "date": "2026-12-31",
       "company": "Anthropic",
       "related": "Anthropic",
       "region": "Estados Unidos / Global",
       "category": "Modelos fundacionales",
-      "source": "Bloomberg.com",
+      "source": "Global Banking & Finance Review",
       "official": false,
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeG9OQlBzMFpHNi1WYlRNM3p3RzFZb2tUZHV2M2VCZ1pHYmdtQWZ4Vm1HTGUxWXZmYWFUd3d4Qnh2VlF5dTBwazJDMmZDREFoWUhJX3NVQ19VeGRiMHNOdVVtRXZ4LXRELTl4M0VlMWNiV3hQQW5qUW1nSG9qYXRHakN0UEZMUkswMmUwZm0yZVRMcGV2b2hmSGVGdThQc1NhLTh3?oc=5"
+    },
+    {
+      "title": "Anthropic’s Expanded Security Push May Slow Model Development - Unite.AI",
+      "summary": "Anthropic’s Expanded Security Push May Slow Model Development &nbsp;&nbsp; Unite.AI",
+      "date": "2026-12-31",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "Unite.AI",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUdNY1JraE4ta1Z5SkdWemdvWVk2T2xsMTRIY3ExWm9pTF9rV3cyX0c4YVJrQnhwNGdSWTFMVUM3cEhxYlpyRFo4dFVpeG5SZFgweXNJM2NOemJNdWlkT2RobHh4eEFCTHNhYVBsMkRZSzNoVEVIMjAtd2N5bGVkOVpfb2JMZ3kyNFE?oc=5"
+    },
+    {
+      "title": "Hackers tried to steal Anthropic's AI model around the time Google's Gemini AI code was stolen - Firstpost",
+      "summary": "Hackers tried to steal Anthropic's AI model around the time Google's Gemini AI code was stolen &nbsp;&nbsp; Firstpost",
+      "date": "2026-12-31",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Firstpost",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjNhVmRBMVRpSDlrbUVhSlQ5eUFvcld4NTFENXVfR0ktTlJVRHNvaHBxSjcybkN6QUViUXVQOGU3OERzVTdtQ1dPT1FTWFZWRm1vcjVySXZ6U2s0bERrRTgxOVo2UG93Wk5EaEtqTlRqTlJQOUp0OVc3aHN5Z25JR0lRZnlxcHBkaVdONHl4aFJnTFdYaHpEdHJvd1NhZUhDMy1mcG1R0gGrAUFVX3lxTE1PRnBFbTg0dnpLSjFBbEFIYmVkSk5DTjE0TjcyaUV2TWxNaDNzaC1FTGJ2aDgzTFAxXzd4ckJaNXNfTVpuaUJkTFRnQll0c2ZZTE53RWVyN05sd1ZHQkY2aDNfYk5VVnRVdVVidkFNVXM0N1A4QzJKUTMydlRDaUZsZDlqQkIyTjFOSWh6RWYtaFlGeEY3ZXl6cWRYaTU0WmIxWEN4NjZ5YUVjYw?oc=5"
+    },
+    {
+      "title": "Google, Anthropic targeted in cyber attacks: Why AI models and trade secrets are at risk - The Indian Express",
+      "summary": "Google, Anthropic targeted in cyber attacks: Why AI models and trade secrets are at risk &nbsp;&nbsp; The Indian Express",
+      "date": "2026-12-31",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "The Indian Express",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzFhUGZnVmVSZ3NKZ1hpUnJhdllkRnVJLUx5VnhTQVgtRkZtUGZCX1U3cmVBTXNmcU9SQm9JZkNLbEItb2xWdXRPNGF0Q3l6TTVVeGNOdlRvZ01JMzFueEdSR2Y1enhURkFvdGlfcmIzaDFlMlhmRU43d0R5emRZdkdxZ0wwTkM3UmhtMk1DRXVuZktybEF0NTZ3cTZ0RWFCR1NIS2I2a0plcEtyWXY0bU8xZ3hSMHVtOVNaX2lxcXlqZFI0MVRiTTNza1J5aElJbGfSAdgBQVVfeXFMTkJ6bEJWMWZPdFdVMEdxTjhyWUt0Smp2Qlo5cU9QZ2NHdVRBNkJ1YWVwN3NDYjYwYjY4MDF1eTZLV29MbnBObDBSVTBFcElTWjhZdjJENVNsQ1l1NnM3c0dhVDRfdjc3bl9hWHRJdFUycFprR1Fnc1dxX2JnTDhkclJXcGdRcWc3bkp0aXJ5RTJIemZqYnlnM25FeXV4WllJRm5ZOEFNbHlPWmdBX2JCWFR0eXU5ckFDREppU2U1X2RIbF8tT1lQWll0VkpUTS1PMmdEdUplMmY2?oc=5"
+    },
+    {
+      "title": "Anthropic's Amodei says AI security must take priority over faster model development (ANT) - Seeking Alpha",
+      "summary": "Anthropic's Amodei says AI security must take priority over faster model development (ANT) &nbsp;&nbsp; Seeking Alpha",
+      "date": "2026-12-31",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Modelos fundacionales",
+      "source": "Seeking Alpha",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFVyc2RNMXZBZ1hlRmtWNmZJRWdVOThVWEN4d2VhT2o0Y1RtS0lvd1N0UGh1cEZOVV9LWFB5WXF5OUw1blEtRGdFenZDaUZmSTBoQjcwdUdKMUtmRnhaa2NULXpGSFM1UThXMkRLc3dmYi1nTDVxeENZamFsYkRkWkRlZlZPR3UwNDQ5SDlQR0EwMEo5TjU5TktlYWlNRk1qdFRiM05KS1Mxdkx3eWt1OHRnNDc5S1JPVmVUMWFR?oc=5"
+    },
+    {
+      "title": "Anthropic foils hacking attempts as Google investigates Gemini model code theft - Interesting Engineering",
+      "summary": "Anthropic foils hacking attempts as Google investigates Gemini model code theft &nbsp;&nbsp; Interesting Engineering",
+      "date": "2026-12-31",
+      "company": "Anthropic",
+      "related": "Anthropic",
+      "region": "Estados Unidos / Global",
+      "category": "Programación y agentes",
+      "source": "Interesting Engineering",
+      "official": false,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSWNCd2VzODBic2RHUFhVX2hibjZxWU1HZWRBdUo4UjgxWWVHeVRUTGZTR3VHNjFyQ0dJemRjYTd1cTh6WnpoQzlFcGJHYVhLZHJVbE16VFVpRlFHSHBQdEY1cTJyM1EzUk96VHo2TDVTc3NiOGFhQ3VPb0lyYUhzVWNpSjFkMlRIXzF4SFlYUmwwdmNJOFcwckN1TVQtcEt3eVFua0dVbw?oc=5"
     }
   ]
 }
